@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  place-items: unset;
+  /* font-family: sans-serif;
+  -webkit-font-smoothing: auto;
+  -moz-font-smoothing: auto;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: auto;
+  text-rendering: optimizeLegibility;
+  font-smooth: always;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none; */
+}
+
+.file-explorer {
+  border: solid;
+  width: 300px;
+  height: 100vh;
+  overflow: auto;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tree {
+  display: flex;
+  flex-direction: column;
+}
+
+.file {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px;
+}
+
+.file-actions {
+  display: none;
+}
+
+.file:hover .file-actions {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.icon-text {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
